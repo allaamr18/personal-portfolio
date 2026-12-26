@@ -349,6 +349,20 @@ body, p, span, a {
     }
 }
 
+@media (max-width: 768px) {
+    .intro {
+        height: 100vh;
+    }
+
+    .about,
+    .skill,
+    .Hobbies,
+    .education,
+    .contact {
+        height: auto;
+        min-height: 100vh;
+    }
+}
 
 
   
