@@ -338,6 +338,17 @@ body, p, span, a {
     }
 }
 
+@media (max-width: 768px) {
+    .intro,
+    .about,
+    .skill,
+    .Hobbies,
+    .education,
+    .contact {
+        background-attachment: scroll;
+    }
+}
+
 
 
   
