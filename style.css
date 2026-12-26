@@ -326,5 +326,18 @@ body, p, span, a {
   }
 
 
+/* Mobile navbar adjustments */
+@media (max-width: 600px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navbar a {
+        font-size: 0.9rem;
+    }
+}
+
+
 
   
